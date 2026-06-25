@@ -33,7 +33,7 @@ Me gusta cruzar la línea entre creatividad y código para construir soluciones 
 
 ---
 
-## 📊 Mis estadísticas en GitHub (modo oscuro)
+## 📊 Estadísticas en GitHub
 
 ### 🔥 GitHub Streak Stats
 Muestra tu racha de contribuciones y actividad relevante:  
