@@ -74,9 +74,6 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dansrubio&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Lenguajes más utilizados" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dansrubio&theme=transparent&hide_border=true" alt="Racha de contribuciones" />
-</p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=dansrubio&theme=onedark&no-frame=true&row=1&column=6" alt="Trofeos de GitHub" />
