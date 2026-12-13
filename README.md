@@ -79,10 +79,6 @@
   <img src="https://streak-stats.demolab.com?user=dansrubio&theme=transparent&hide_border=true" alt="Racha de contribuciones" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dansrubio&theme=onedark&no-frame=true&row=1&column=6" alt="Trofeos de GitHub" />
-</p>
-
 
 ---
 
