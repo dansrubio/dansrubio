@@ -22,70 +22,48 @@
 
 ### Diseño y edición
 
-<table>
-  <tr>
-    <td align="left" width="120"><img src="https://api.iconify.design/logos/adobe-photoshop.svg" width="42" height="42" alt="Photoshop" /><br /><sub>Photoshop</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/logos/adobe-illustrator.svg" width="42" height="42" alt="Illustrator" /><br /><sub>Illustrator</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/logos/adobe-lightroom.svg" width="42" height="42" alt="Lightroom" /><br /><sub>Lightroom</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/logos/adobe-premiere.svg" width="42" height="42" alt="Premiere Pro" /><br /><sub>Premiere Pro</sub></td>
-  </tr>
-  <tr>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/davinciresolve.svg?color=%23233A51" width="42" height="42" alt="DaVinci Resolve" /><br /><sub>DaVinci Resolve</sub></td>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/blender.svg?color=%23E87D0D" width="42" height="42" alt="Blender" /><br /><sub>Blender</sub></td>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/coreldraw.svg?color=%23000000" width="42" height="42" alt="CorelDRAW" /><br /><sub>CorelDRAW</sub></td>
-    <td align="left"><img src="https://api.iconify.design/devicon/canva.svg" width="42" height="42" alt="Canva" /><br /><sub>Canva</sub></td>
-  </tr>
-  <tr>
-    <td align="left"><img src="https://api.iconify.design/streamline-logos/affinity-logo.svg?color=%237E4DD2" width="42" height="42" alt="Affinity" /><br /><sub>Affinity</sub></td>
-    <td colspan="3"></td>
-  </tr>
-</table>
+<p align="left">
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" alt="Illustrator" />
+  <img src="https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white" alt="Lightroom" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white" alt="Premiere Pro" />
+  <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/CorelDRAW-00A859?style=flat-square" alt="CorelDRAW" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Affinity-7E4DD2?style=flat-square" alt="Affinity" />
+  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS Studio" />
+  <img src="https://img.shields.io/badge/Audacity-0000CC?style=flat-square&logo=audacity&logoColor=white" alt="Audacity" />
+</p>
 
-### Desarrollo, bases de datos y programación
+### Desarrollo, servidores y herramientas
 
-<table>
-  <tr>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/python.svg?color=%233776AB" width="42" height="42" alt="Python" /><br /><sub>Python</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/devicon/vscode.svg" width="42" height="42" alt="Visual Studio Code" /><br /><sub>Visual Studio Code</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/pycharm.svg?color=%23000000" width="42" height="42" alt="PyCharm" /><br /><sub>PyCharm</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/git.svg?color=%23F05032" width="42" height="42" alt="Git" /><br /><sub>Git</sub></td>
-  </tr>
-  <tr>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/github.svg?color=%23181717" width="42" height="42" alt="GitHub" /><br /><sub>GitHub</sub></td>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/mysql.svg?color=%234479A1" width="42" height="42" alt="MySQL" /><br /><sub>MySQL</sub></td>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/sqlite.svg?color=%23003B57" width="42" height="42" alt="SQLite" /><br /><sub>SQLite</sub></td>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%234169E1" width="42" height="42" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
-  </tr>
-  <tr>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/mongodb.svg?color=%2347A248" width="42" height="42" alt="MongoDB" /><br /><sub>MongoDB</sub></td>
-    <td align="left"><img src="https://api.iconify.design/simple-icons/supabase.svg?color=%233FCF8E" width="42" height="42" alt="Supabase" /><br /><sub>Supabase</sub></td>
-    <td colspan="2"></td>
-  </tr>
-</table>
-
-### Servidores, herramientas y plataformas
-
-<table>
-  <tr>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/docker.svg?color=%232496ED" width="42" height="42" alt="Docker" /><br /><sub>Docker</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/markdown.svg?color=%23000000" width="42" height="42" alt="Markdown" /><br /><sub>Markdown</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/wordpress.svg?color=%2321759B" width="42" height="42" alt="WordPress" /><br /><sub>WordPress</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/cloudflare.svg?color=%23F38020" width="42" height="42" alt="Cloudflare" /><br /><sub>Cloudflare</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/obsstudio.svg?color=%23302E31" width="42" height="42" alt="OBS Studio" /><br /><sub>OBS Studio</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/audacity.svg?color=%23000CFE" width="42" height="42" alt="Audacity" /><br /><sub>Audacity</sub></td>
-  </tr>
-</table>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white" alt="PyCharm" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+</p>
 
 ### Sistemas operativos
 
-<table>
-  <tr>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/archlinux.svg?color=%231793D1" width="42" height="42" alt="Arch Linux" /><br /><sub>Arch Linux</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/devicon/debian.svg" width="42" height="42" alt="Debian" /><br /><sub>Debian</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/devicon/ubuntu.svg" width="42" height="42" alt="Ubuntu" /><br /><sub>Ubuntu</sub></td>
-    <td align="left" width="120"><img src="https://api.iconify.design/simple-icons/windows.svg?color=%230078D4" width="42" height="42" alt="Windows" /><br /><sub>Windows</sub></td>
-  </tr>
-</table>
+<p align="left">
+  <img src="https://img.shields.io/badge/CachyOS-00A3E0?style=flat-square&logo=linux&logoColor=white" alt="CachyOS (sistema principal)" />
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+</p>
 
 
 ---
@@ -112,6 +90,6 @@
 
 <p align="center">
   <a href="https://t.me/daniel_srub">
-    <img src="https://img.shields.io/badge/Telegram-Contactar-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Contactar por Telegram" />
+    <img src="https://img.shields.io/badge/CONTACTAR_POR_TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="60" alt="Contactar por Telegram" />
   </a>
 </p>
