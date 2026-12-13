@@ -1,56 +1,59 @@
-# 👋 ¡Hey! Bienvenido a mi GitHub
+**Diseñador gráfico y editor**, con gran interés por la programación y la tecnología. Combino creatividad y conocimientos técnicos para desarrollar ideas, crear contenido y resolver problemas.
 
-Soy un **diseñador gráfico cubano**, entusiasta de **Python**, la programación, la tecnología y un apasionado gamer.  
-Me gusta cruzar la línea entre creatividad y código para construir soluciones que no solo se vean bien, sino que funcionen.
+## 🧭 Sobre mí
+
+🎨 Diseño gráfico y edición de contenido visual y audiovisual.
+💻 Programación, informática y aprendizaje continuo de nuevas tecnologías.
+🖥️ Experiencia en despliegue y configuración de servidores y bases de datos.
+🤝 Trabajo de forma independiente o en equipo, según cada proyecto.
+🤖 Integro herramientas de IA en mis flujos de trabajo cuando aportan valor.
+
+## 🛠️ Herramientas y tecnologías
+
+### 🎨 Diseño y edición
+
+[![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)](https://www.adobe.com/products/photoshop.html)
+[![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)](https://www.adobe.com/products/illustrator.html)
+[![Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white)](https://www.adobe.com/products/lightroom.html)
+[![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)](https://www.adobe.com/products/premiere.html)
+[![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)](https://www.blackmagicdesign.com/products/davinciresolve)
+[![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)](https://www.blender.org/)
+[![CorelDRAW](https://img.shields.io/badge/CorelDRAW-000000?style=flat-square&logo=coreldraw&logoColor=white)](https://www.coreldraw.com/)
+[![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)](https://www.canva.com/)
+[![Affinity](https://img.shields.io/badge/Affinity-1B72BE?style=flat-square&logo=affinity&logoColor=white)](https://affinity.serif.com/)
+
+### 💻 Programación y desarrollo
+
+[![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)](https://www.jetbrains.com/pycharm/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dansrubio)
+
+### 🗄️ Servidores, bases de datos y servicios
+
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/)
+
+### 🖥️ Sistemas operativos
+
+[![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)](https://archlinux.org/)
+[![CachyOS](https://img.shields.io/badge/CachyOS-0A8?style=flat-square&logo=cachyos&logoColor=white)](https://cachyos.org/)
+
+## ⚙️ Cómo trabajo
+
+Enfoque práctico, aprendizaje sobre la marcha y búsqueda de soluciones que funcionen. Disfruto tanto trabajando por mi cuenta como colaborando con otras personas.
+
+## 📊 GitHub Profile Summary
+
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dansrubio&theme=default)
 
 ---
 
-## 🚀 Sobre mí
+## 📫 Contacto y redes
 
-- 🎨 Diseñador gráfico con experiencia en branding, contenido digital y edición audiovisual  
-- 🧠 Entusiasta de la programación y la tecnología, siempre explorando nuevas herramientas  
-- ⚙️ Actualmente aprendiendo **Python** para automatizar procesos y crear proyectos propios  
-- 🎮 Gamer de corazón: la estrategia y creatividad también se entrenan jugando  
-
----
-
-## 🛠️ Tecnologías y herramientas
-
-![Photoshop](https://img.shields.io/badge/Photoshop-blue?style=flat&logo=adobe-photoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-orange?style=flat&logo=adobe-illustrator&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-purple?style=flat&logo=adobe-premiere-pro&logoColor=white)
-![CorelDRAW](https://img.shields.io/badge/CorelDRAW-blue?style=flat&logo=coreldraw&logoColor=white)
-
-![Python](https://img.shields.io/badge/Python-blue?style=flat&logo=python&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-black?style=flat&logo=pycharm&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-blue?style=flat&logo=visual-studio-code&logoColor=white)
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github&logoColor=white)
-
----
-
-## 📊 Estadísticas en GitHub
-
-### 🔥 GitHub Streak Stats
-Muestra tu racha de contribuciones y actividad relevante:  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dansrubio&theme=dark&hide_border=false)
-
-### 📈 GitHub Profile Summary
-Resumen de tu perfil y repositorios más usados:  
-![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dansrubio&theme=dark)  
-![Most Used Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dansrubio&theme=dark)
-
-### 📅 Contribution Graph
-Gráfico diario de contribuciones de GitHub:  
-![GitHub Contributions](https://ghchart.rshah.org/dansrubio)
-
----
-
-## ⚡ Un poco de filosofía
-
-> *"La creatividad es la inteligencia divirtiéndose."*  
-> — Albert Einstein
+[![Telegram](https://img.shields.io/badge/Telegram-@dansrubio-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/dansrubio)
+[![Instagram](https://img.shields.io/badge/Instagram-@dansrubio-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/dansrubio)
+[![GitHub](https://img.shields.io/badge/GitHub-dansrubio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dansrubio)
